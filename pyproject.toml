@@ -1,0 +1,20 @@
+[project]
+name = "dbtproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Md Harun Or Roshid", email = "harunrhimu@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.11",
+    "dbt-duckdb>=1.11",
+]
+
+[project.scripts]
+dbtproject = "dbtproject:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
