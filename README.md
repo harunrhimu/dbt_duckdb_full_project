@@ -1,0 +1,1 @@
+# dbt_duckdb_full_project
